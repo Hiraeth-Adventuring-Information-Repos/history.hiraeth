@@ -460,6 +460,30 @@
             html { scroll-behavior:auto }
             .star { animation:none }
         }
+        .tools select { background:#19162e; color:#ede4cb; padding:.65rem; border:1px solid #71658a; border-radius:.5rem; max-width:100% }
+        #era-links a { border-radius:.6rem; min-width:8rem }
+        #era-links small, .entry em { display:block; font: .78rem/1.6 system-ui; opacity:.85 }
+        #modal-content { padding:2.6rem clamp(1rem, 5vw, 3rem); overflow-wrap:anywhere }
+        #modal-content button:not(#modal-close-btn), #modal-content a {
+            text-decoration:underline; text-underline-offset:3px; padding:.35rem 0;
+        }
+        #modal-content h4 { font-weight:bold; margin-top:1rem }
+        #connections { display:flex; flex-wrap:wrap; gap:0 1rem }
+        #references { font-size:1rem }
+        #references li { margin-block:.35rem }
+        #share { display:flex; gap:1rem; align-items:center; flex-wrap:wrap }
+        #account-label { font:600 .8rem system-ui; letter-spacing:.05em; margin-bottom:.6rem }
+        #era-links a[hidden], [hidden] { display:none !important }
+        @media(max-width:640px) {
+            #modal-title { font-size:1.8rem }
+            header { padding-block:3.5rem 1.25rem !important }
+            header h1 { font-size:clamp(1.8rem, 8vw, 2.5rem) !important; margin-bottom:.4rem !important }
+            header > p { font-size:1.1rem !important; line-height:1.3 !important }
+            header > .relative, #era-links, .tools { margin-top:1rem }
+            #era-links a { padding:.3rem .1rem; min-width:0 }
+            .tools { gap:.4rem }
+            .tools select { padding:.55rem .3rem }
+        }
     </style>
 </head>
 <body class="antialiased">
@@ -517,10 +541,22 @@
             <div id="search-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
             <nav id="era-links" aria-label="Jump to an era"></nav>
             <div class="tools">
-                <span id="result-count"></span>
+                <span id="result-count"></span><span id="active-tags" class="empty:hidden"></span>
                 <button id="reading">Show list</button>
+                <select id="order" aria-label="Timeline order">
+                    <option value="recent">Newest first</option><option value="old">Oldest first</option>
+                </select>
+                <select id="account" aria-label="Filter by kind of account">
+                    <option value="">All accounts</option><option>Recorded history</option>
+                    <option>Religious tradition</option><option>Folklore</option><option>Disputed account</option>
+                </select>
                 <button id="reset" hidden>Clear filters</button>
             </div>
+            <details class="mt-4 mx-auto max-w-xl text-gray-300">
+                <summary class="cursor-pointer">How to read the dates and accounts</summary>
+                <p class="mt-2">Year 0 marks Beccin’s founding. Negative years come before it. Traditional dates come from older chronicles. Where years are unknown, events follow the order of the story.</p>
+                <p class="mt-2">Recorded history draws on chronicles and witnesses. Religious traditions recount sacred teachings. Folklore preserves stories passed down in the telling. Disputed accounts differ over causes, participants or dates. Open an event for its sources and related stories.</p>
+            </details>
         </header>
 
         <!-- 
@@ -652,7 +688,7 @@
                 <div class="text-center mb-12">
                     <button class="preamble-toggle text-gray-400 hover:text-white transition-colors" aria-expanded="false" aria-controls="preamble-antediluvian">More about this era...</button>
                     <div id="preamble-antediluvian" class="preamble-content hidden mt-4 text-left max-w-3xl mx-auto">
-                        <p>In the First Weaving, Voidos, Pythia and Minos bring space, life and time together. The goddess Pythia lends her name to the world. The Feywild and Shadowfell mirror the Material Plane, one in wild abundance, the other in grief.</p>
+                        <p>In the First Weaving, Voidos, Pythia and Minos bring space, life and time together. The goddess Pythia lends her name to the world. Marfar (the Feywild) and Narfars (the Shadowfell) mirror the Material Plane, one in wild abundance, the other in grief.</p>
                     </div>
                 </div>
                 <div class="star-chart-container">
@@ -679,14 +715,21 @@
 
             <!-- Header container for back button and title -->
             <div class="relative mb-2">
-                <button id="modal-back-btn" aria-label="Go back to parent event" class="hidden absolute -left-16 top-0 text-xl hover:underline">&larr; Back</button>
+                <button id="modal-back-btn" aria-label="Go back to parent event" class="hidden text-xl hover:underline">&larr; Back</button>
+                <p id="account-label"></p>
                 <h3 id="modal-title" class="text-4xl font-bold">Event Title Goes Here</h3>
             </div>
 
             <!-- Navigation Buttons -->
             
             <p id="modal-date" class="text-lg mb-6">Event Date</p>
-            <p id="modal-description" class="text-lg leading-relaxed">Full event description goes here.</p>
+            <div id="modal-description" class="text-lg leading-relaxed"></div>
+            <div id="share"><a id="permalink">Event link</a><button id="copy-link">Copy link</button><span id="copied" role="status"></span></div>
+            <div id="topics" class="flex flex-wrap gap-x-4"></div>
+            <h4>Related events</h4>
+            <div id="connections"></div>
+            <h4>Sources and further reading</h4>
+            <ul id="references"></ul>
 
             <div class="rumor-box">
                 <h4>Rumor</h4>
@@ -706,9 +749,7 @@
             { id: 'ancient-era', file: 'ancient-era.json', type: 'star' },
             { id: 'antediluvian-age', file: 'antediluvian-age.json', type: 'star' }
         ];
-        const timelineData = {}; // Global object to hold all event data after fetching.
-        let sortedEventIds = []; // Holds ALL event IDs, sorted chronologically ONE TIME.
-        let currentEventIndex = -1; // To track the currently open event IN THE SORTED LIST.
+        const timelineData = Object.create(null); // Global object to hold all event data after fetching.
         let lastFocusedElement = null; // Store element that opened the modal
         let allTags = new Set(); // To store all unique tags
         let activeTagsSet = new Set(); // To track currently selected tag values
@@ -735,6 +776,20 @@
                 timelineData[id]?.title || id.replaceAll('_', ' '));
         }
 
+        const account = document.getElementById('account');
+        const order = document.getElementById('order');
+        account.onchange = handleFilterChange;
+        order.onchange = () => {
+            // A spatial star chart cannot display a reading order.
+            if (order.value === 'old') reading = true;
+            const eras = order.value === 'old' ? [...erasConfig].reverse() : erasConfig;
+            for (const era of eras) {
+                document.getElementById('era-links').append(era.link);
+                document.getElementById('main-content').append(cachedSections[era.id]);
+            }
+            handleFilterChange();
+        };
+
         let reading = matchMedia('(max-width: 640px)').matches;
         const viewButton = document.getElementById('reading');
         viewButton.addEventListener('click', () => {
@@ -747,8 +802,10 @@
             document.querySelector('main').classList.toggle('reading', reading);
             viewButton.textContent = reading ? 'Show cards and stars' : 'Show list';
             const searchTermLower = searchTerm.toLowerCase();
-            const hasSearch = searchTerm !== '';
+            const hasSearch = searchTerm !== '' || Boolean(account.value);
+            const oldest = order.value === 'old';
             const hasTags = selectedTags.length > 0;
+            document.getElementById('active-tags').textContent = selectedTags.join(' + ');
 
             // ⚡ Bolt Optimization: Hoisted string operations
             // We compute this once per render instead of on every single event iteration.
@@ -769,6 +826,7 @@
                         for (let i = 0; i < eraData.length; i++) {
                             const event = eraData[i];
                             // ⚡ Bolt Optimization: Use pre-computed searchable string and early returns
+                            if (account.value && event.account !== account.value) continue;
                             if (hasSearch && !event._searchableText.includes(searchTermLower)) continue;
 
                             let hasAllTags = true;
@@ -788,6 +846,7 @@
                         }
                     }
 
+                    if (oldest) filteredData = [...filteredData].reverse();
                     // ⚡ Bolt Optimization: Array Memoization to skip redundant HTML generation
                     // Check if the exact same array elements are present
                     let isSameArray = container._lastFilteredData === filteredData;
@@ -811,9 +870,9 @@
                         if (reading) {
                             newHtml = filteredData.map(event => `
                                 <div class="entry event-trigger" tabindex="0" role="button" data-event-id="${event.id}">
-                                    <small>${displayDate(event.date)}</small><strong>${event.title}</strong>
+                                    <small>${displayDate(event.date)}</small><strong>${event.title}<em>${event.account}</em></strong>
                                 </div>`).join('');
-                        } else if (!hasSearch && !hasTags) {
+                        } else if (!hasSearch && !hasTags && !oldest) {
                             // Bypass HTML generation completely if no filters are applied
                             newHtml = eraDataMap[era.id]._cachedFullHtml;
                         } else {
@@ -844,7 +903,10 @@
                         }
                     }
 
+                    era.link.querySelector('small').textContent = filteredData.length + (filteredData.length === 1 ? ' event' : ' events');
                     era.link.hidden = !filteredData.length;
+                    const sidebarLink = document.querySelector('#sidebar a[href="#' + era.id + '"]');
+                    if (sidebarLink) sidebarLink.hidden = era.link.hidden;
                     totalResults += filteredData.length;
                 }
             });
@@ -904,7 +966,7 @@
 
             return `
                 <div class="event-trigger event-card ${eraClass} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900" tabindex="0" role="button" aria-label="View event: ${event.title.replace(/"/g, '&quot;')}" data-event-id="${event.id}" data-theme="${event.theme}">
-                    <p class="event-date text-sm mb-2">${event.date}</p>
+                    <p class="event-date text-sm mb-2">${event.date} · ${event.account}</p>
                     <h3 class="event-title text-2xl font-bold mb-3">${event.title}</h3>
                     ${pTag}
                     ${subEventsHtml}
@@ -915,7 +977,7 @@
 
         // Function to create a star event HTML string for star-chart sections
         function createStarEvent(event) {
-            const summary = event.short_description || event.description.substring(0, 150) + '...';
+            const summary = event.summary || event.short_description || event.description.substring(0, 150) + '...';
             return `
                 <div class="event-trigger star clickable focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900" tabindex="0" role="button" aria-label="View event: ${event.title.replace(/"/g, '&quot;')}" data-event-id="${event.id}" data-theme="${event.theme}" style="top: ${event.position.top}; left: ${event.position.left};">
                     <span class="star-label">${event.title}</span>
@@ -954,7 +1016,11 @@
         // Main function to fetch data and build the timeline
         async function initializeTimeline() {
             try {
-                const responses = await Promise.all(erasConfig.map(era => fetch(era.file).then(res => res.json())));
+                const responses = await Promise.all(erasConfig.map(async era => {
+                    const response = await fetch(era.file);
+                    if (!response.ok) throw new Error('Could not load ' + era.file);
+                    return response.json();
+                }));
 
                 responses.forEach((eraData, index) => {
                     const era = erasConfig[index];
@@ -963,7 +1029,7 @@
 
                         // ⚡ Bolt Optimization: Pre-compute searchable text string to avoid multiple toLowerCase() calls during render
                         event._searchableText = [
-                            event.date, event.tags?.join(' '), event.aliases?.join(' '),
+                            event.account, event.date, event.tags?.join(' '), event.aliases?.join(' '),
                             event.sub_events?.map(sub => sub.title).join(' '),
                             event.title || '',
                             event.description || '',
@@ -985,10 +1051,12 @@
                     era.link = document.createElement('a');
                     era.link.href = '#' + era.id;
                     era.link.textContent = document.querySelector('#' + era.id + ' h2').textContent.replace(/^The /, '');
+                    era.link.append(document.createElement('small'));
                     document.getElementById('era-links').append(era.link);
 
                     // Cache the pre-sorted era data
-                    eraDataMap[era.id] = eraData.sort((b, a) => (a.order_id || '').localeCompare(b.order_id || ''));
+                    eraDataMap[era.id] = era.type === 'star' ? eraData.reverse()
+                        : eraData.sort((a, b) => b.order_id.localeCompare(a.order_id));
 
                     // Cache the container DOM element
                     cachedContainers[era.id] = era.type === 'card'
@@ -1002,14 +1070,6 @@
                     eraDataMap[era.id]._cachedFullHtml = eraData.map(event => event._cachedHtml).join('');
                 });
 
-                // --- CRITICAL FIX ---
-                // Sort all events by their order_id ONCE and store the sorted IDs.
-                // This becomes the master list for navigation, immune to filtering.
-                sortedEventIds = Object.values(timelineData)
-                    .sort((a, b) => (a.order_id || '').localeCompare(b.order_id || ''))
-                    .map(event => event.id);
-
-
                 populateTagFilters();
                 renderTimeline(); // Initial render
                 setupEventListeners(); // Setup search and filter listeners
@@ -1021,6 +1081,16 @@
                     header.insertAdjacentHTML('afterend', '<p class="text-center text-red-500">Failed to load timeline data. Please try refreshing the page.</p>');
                 }
             }
+        }
+
+        function resetFilters(tag = '') {
+            document.getElementById('search-input').value = '';
+            document.getElementById('sidebar-search-input').value = '';
+            account.value = '';
+            activeTagsSet.clear();
+            if (tag) activeTagsSet.add(tag);
+            document.querySelectorAll('.tag-checkbox').forEach(cb => cb.checked = cb.value === tag);
+            handleFilterChange();
         }
 
         function handleFilterChange() {
@@ -1066,17 +1136,10 @@
                 debouncedRender();
             });
 
-            const clearSearchBtn = document.getElementById('clear-search-btn');
-            if (clearSearchBtn) {
-                clearSearchBtn.addEventListener('click', () => {
-                    searchInput.value = '';
-                    sidebarSearchInput.value = '';
-                    activeTagsSet.clear();
-                    document.querySelectorAll('.tag-checkbox').forEach(cb => cb.checked = false);
-                    handleFilterChange();
-                    searchInput.focus();
-                });
-            }
+            document.getElementById('clear-search-btn').onclick = () => {
+                resetFilters();
+                searchInput.focus();
+            };
 
             // Keyboard shortcut '/' to focus search input
             document.addEventListener('keydown', (e) => {
@@ -1098,6 +1161,101 @@
         const modalDate = document.getElementById('modal-date');
         const modalDescription = document.getElementById('modal-description');
         const modalRumor = document.getElementById('modal-rumor');
+
+        // Each thread follows one subject across eras. Neighbours give short, reciprocal links.
+        const threads = [
+            'the_primal_echo creation_of_hiraeth logos_speaks first_sunrise birth_of_night sundering_of_the_sea',
+            'creation_of_hiraeth forging_of_the_world the_feywild_reflection the_shadow_plane first_death',
+            'the_shadow_plane 507 3 silence',
+            'gift_of_free_will the_first_lie first_war first_sacrifice the_great_flood jailing_of_the_ancient_evil the_primal_echo',
+            'first_sunrise contest_of_seasons opossums_gift 4 white_silence',
+            'creation_of_hiraeth creation_of_dragons gift_of_voice discovery_of_primal_magic 303',
+            'arrival_of_the_elves cormanthil white_silence 306 502 5 3',
+            'birth_of_loron the_first_dream birth_of_inspiration_and_memory descent_of_arcana',
+            'forging_of_the_giants giants_creation dwarven_rebellion giants_exodus the_great_flood',
+            'first_murder dwarven_rebellion 302 508',
+            'forging_of_the_hells rise_of_lilith slaying_of_pixis',
+            'the_chaining_of_tiamat 2 rise_of_lilith',
+            'creation_of_dragons dragon_rebellion voidos_bound creation_of_humans descent_of_arcana martyrdom_of_arcana arcane_schools 303 305 306',
+            'creation_of_gnomes creation_of_domestics martyrdom_of_arcana divine_intervention draconic_diaspora 301 307',
+            "dragon_rebellion dragon_ascendancy the_dragon's_blight the_first_plague",
+            'dragon_ascendancy the_chaining_of_tiamat draconic_diaspora',
+            'martyrdom_of_arcana first_witches_council the_magic_schism rise_of_lilith',
+            'first_witches_council 403 3',
+            'creation_of_humans 304 503 beccin_founding armistice 5',
+            '401 504 506 507 the_feywild_reflection',
+            '404 502 305',
+            '402 6 beccin_founding',
+            '501 505 armistice reconstruction currency iron_act silence',
+            '1 6'
+        ].map(line => line.split(' '));
+
+        const permalink = document.getElementById('permalink');
+        const copied = document.getElementById('copied');
+        document.getElementById('copy-link').onclick = async () => {
+            try {
+                await navigator.clipboard.writeText(permalink.href);
+                copied.textContent = 'Link copied';
+            } catch {
+                copied.textContent = 'Use the event link to copy its address.';
+                permalink.focus();
+            }
+        };
+
+        function showContext(event, sub) {
+            const id = String(event.id);
+            const url = new URL(location.href);
+            url.search = '';
+            url.hash = '';
+            url.searchParams.set('event', id);
+            if (sub) url.searchParams.set('sub', sub);
+            permalink.href = url.href;
+            copied.textContent = '';
+            document.getElementById('account-label').textContent = event.account;
+            const topics = document.getElementById('topics');
+            topics.replaceChildren();
+            for (const tag of event.tags || []) {
+                const button = document.createElement('button');
+                button.textContent = 'Explore ' + tag;
+                button.onclick = () => {
+                    closeModal();
+                    lastFocusedElement = document.getElementById('search-input');
+                    resetFilters(tag);
+                    document.querySelector('header').scrollIntoView();
+                };
+                topics.append(button);
+            }
+            const related = new Set();
+            for (const thread of threads) {
+                const index = thread.indexOf(id);
+                if (index < 0) continue;
+                for (const key of [thread[index - 1], thread[index + 1]]) {
+                    if (timelineData[key]) related.add(key);
+                }
+            }
+            const links = document.getElementById('connections');
+            links.replaceChildren();
+            for (const key of related) {
+                const button = document.createElement('button');
+                button.textContent = timelineData[key].title;
+                button.onclick = () => openModal(key);
+                links.append(button);
+            }
+            const references = document.getElementById('references');
+            references.replaceChildren();
+            for (const source of event.sources || ['Earlier timeline']) {
+                const item = document.createElement('li');
+                if (source === 'Earlier timeline') {
+                    const link = document.createElement('a');
+                    link.href = 'https://github.com/Hiraeth-Adventuring-Information-Repos/history.hiraeth/blob/5839a10f88f5e3b79fe125e298cd1c2f07c077e6/' + event.era + '.json';
+                    link.textContent = 'Earlier timeline · ' + (event.aliases?.[0] || event.title);
+                    item.append(link);
+                } else {
+                    item.textContent = source;
+                }
+                references.append(item);
+            }
+        }
 
         function openModal(eventId, subEventId = null) {
             const eventData = timelineData[eventId];
@@ -1123,7 +1281,7 @@
             }
 
 
-            currentEventIndex = sortedEventIds.findIndex(id => id == eventId);
+            showContext(eventData, parentEventId ? subEventId : null);
 
             modalTitle.textContent = dataToShow.title;
             modalDate.textContent = displayDate(dataToShow.date || eventData.date); // Fallback to parent date
@@ -1136,7 +1294,7 @@
                 });
                 finalDescription += '</ul>';
             }
-            modalDescription.innerHTML = finalDescription;
+            modalDescription.innerHTML = finalDescription.replace(/`([^`]+)`/g, '$1').replace(/\*([^*]+)\*/g, '<em>$1</em>');
 
             const rumor = (() => {
                 const rumors = dataToShow.rumors || eventData.rumors;
@@ -1147,7 +1305,7 @@
                 return rumors[randomIndex];
             })();
             modalRumor.closest('.rumor-box').hidden = !rumor;
-            modalRumor.textContent = rumor;
+            modalRumor.textContent = rumor.replace(/[`*]/g, '');
 
             modalContent.className = 'modal-content-base'; // Reset classes
             const theme = dataToShow.theme || eventData.theme;
@@ -1166,7 +1324,8 @@
             modalBackBtn.style.color = buttonColor;
 
 
-            lastFocusedElement = document.activeElement;
+            if (modalContainer.classList.contains('hidden')) lastFocusedElement = document.activeElement;
+            modalContent.scrollTop = 0;
             modalBackdrop.classList.remove('hidden');
             modalContainer.classList.remove('hidden');
 
