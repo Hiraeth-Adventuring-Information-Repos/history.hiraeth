@@ -24,10 +24,10 @@
         "order_id": "02052",
         "theme": "mosaic",
         "date": "c. -3,020 BEC",
-        "title": "Rise of the Atheneum",
-        "summary": "The Atheneum forms within the First Elven State to fend off the Becarras barbarians.",
-        "short_description": "The Atheneum, a complex government, forms within the First Elven State to fend off barbarian hordes.",
-        "description": "The Atheneum forms within the First Elven State, a complex government designed to fend off the 'Becarras barbarians' (early Beccin peoples).",
+        "title": "Rise of the Athenaeum",
+        "summary": "The Athenaeum forms within the First Elven State to fend off the Becarras barbarians.",
+        "short_description": "The Athenaeum, a complex government, forms within the First Elven State to fend off barbarian hordes.",
+        "description": "The Athenaeum forms within the First Elven State, a complex government designed to fend off the 'Becarras barbarians' (early Beccin peoples).",
         "tags": [
             "elven",
             "politics",
@@ -35,7 +35,7 @@
         ],
         "rumors": [
             "The 'barbarians' were just humans who wanted their land back from the elves.",
-            "The 'Atheneum' was just a library. The 'government' part came later, when the librarians got ambitious.",
+            "The 'Athenaeum' was just a library. The 'government' part came later, when the librarians got ambitious.",
             "Beccarack himself was a half-elf, which is why the elves hated him so much."
         ]
     },
@@ -96,7 +96,7 @@
         "rumors": [
             "Written magic is *weaker* than rune magic. It's just faster. It's quantity over quality.",
             "The first 'spellbook' was just a dragon's diary, which a human found and misunderstood.",
-            "The Atheneum hunts down and destroys rune-magic users. They see it as a threat."
+            "The Athenaeum hunts down and destroys rune-magic users. They see it as a threat."
         ]
     },
     {
@@ -136,7 +136,7 @@
         "rumors": [
             "The gods knew they weren't all dead. They just got *bored* and didn't want to pay the bounty anymore.",
             "The bounty hunters became a problem themselves, so the gods just fired them all.",
-            "The dragons that fled to Astrousia are the 'God Kings' the Atheneum is fighting. It's the same war, just with a new name."
+            "The dragons that fled to Astrousia are the 'God Kings' the Athenaeum is fighting. It's the same war, just with a new name."
         ]
     }
 ]

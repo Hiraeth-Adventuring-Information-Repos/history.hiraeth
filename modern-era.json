@@ -1,47 +1,89 @@
 [
     {
         "id": 6,
-        "order_id": "05000",
+        "order_id": "5000",
         "theme": "scroll",
         "date": "-25 BEC",
-        "title": "The Stars Fall",
-        "summary": "As prophesied, the stars fall from the sky, a cataclysm that marks the true beginning of the new era.",
-        "short_description": "The Starfall Prophecy is fulfilled as the stars fall from the sky, a cataclysm that reshapes the world and marks the true beginning of the Modern Era.",
-        "description": "The Starfall Prophecy was fulfilled. In a cataclysmic event, the stars fell from the sky, impacting the world and reshaping coastlines, politics, and magic itself. This is the true start of the Modern Era.",
+        "title": "The Night of Fallen Stars",
+        "summary": "Stars streak across the Last Elven State and plunge into the southern Thalassia.",
+        "short_description": "Stars streak across the Last Elven State and plunge into the southern Thalassia.",
+        "description": "Along the path the stars traced across the sky, families tell of children born with celestial gifts. In Eschatia, the births of aasimar are still remembered alongside the night the stars fell.",
         "tags": [
             "prophecy",
             "cataclysm",
             "divine"
         ],
-        "rumors": [
-            "They weren't stars. They were the *ships* of the Giants, returning from space. And they crashed.",
-            "Each fallen star is a divine spark. Anyone who finds one can become a god. Or a monster.",
-            "The gods didn't *cause* the stars to fall. The planar barrier *failed*, and this was the result. They're just as scared as we are."
+        "rumors": [],
+        "aliases": [
+            "The Stars Fall"
         ]
+    },
+    {
+        "id": "beccin_founding",
+        "theme": "scroll",
+        "date": "0 BEC",
+        "tags": [
+            "Beccin"
+        ],
+        "title": "The Founding of the Beccin Empire",
+        "summary": "Beccin begins its count of years.",
+        "short_description": "Beccin begins its count of years.",
+        "description": "The founding gives the imperial calendar its starting point. The Night of Fallen Stars lies twenty-five years before it.",
+        "rumors": [],
+        "order_id": "5001"
+    },
+    {
+        "id": "armistice",
+        "theme": "scroll",
+        "date": "50 BEC",
+        "tags": [
+            "Beccin",
+            "Eschatia"
+        ],
+        "title": "The Great Betrayal",
+        "summary": "The Gilded Nations and Beccin end the Great War without Eschatia at the table.",
+        "short_description": "The Gilded Nations and Beccin end the Great War without Eschatia at the table.",
+        "description": "Eschatia fought alongside the Gilded Nations. To the allies who signed the treaty, it was an armistice. To the republic left exposed by its terms, it became the Great Betrayal.",
+        "rumors": [],
+        "order_id": "5002"
     },
     {
         "id": 5,
-        "order_id": "05001",
+        "order_id": "5003",
         "theme": "scroll",
         "date": "50 BEC",
-        "title": "Founding of the Atheneum",
-        "summary": "The Wizard's Council formally establishes the Atheneum on lands from the Last Elven State.",
-        "short_description": "The Wizard's Council re-forms as the Atheneum, centralizing and regulating magical study on lands granted by the Last Elven State.",
-        "description": "Seeking to centralize and regulate magical study, the Wizard's Council re-formed as the Atheneum. They were granted lands from the former Last Elven State to build their academies.",
+        "title": "The Athenaeum Leaves Eschatia",
+        "summary": "As the armistice takes effect, Eschatia loses the mages who maintained its defenses.",
+        "short_description": "As the armistice takes effect, Eschatia loses the mages who maintained its defenses.",
+        "description": "The Athenaeum had long governed its own affairs within Eschatia. When it withdrew, the republic lost scholars, engineers and the knowledge it needed to keep its defenses working.",
         "tags": [
-            "magic",
-            "politics",
-            "education"
+            "Eschatia",
+            "magic"
         ],
-        "rumors": [
-            "The Atheneum is just a way for the elves to control human magic. All the real power is still held by elven archmages.",
-            "They built the Atheneum on the ruins of the Crystal Spire. The place is haunted, and magic there is... strange.",
-            "The first act of the Atheneum was to lock away the knowledge of rune magic. They're afraid of the old ways."
+        "rumors": [],
+        "aliases": [
+            "Atheneum",
+            "Athenium"
         ]
     },
     {
+        "id": "reconstruction",
+        "theme": "scroll",
+        "date": "55 BEC",
+        "tags": [
+            "Beccin",
+            "Eschatia"
+        ],
+        "title": "The Price of Reconstruction",
+        "summary": "Beccin offers Eschatia low-interest loans to rebuild after the war.",
+        "short_description": "Beccin offers Eschatia low-interest loans to rebuild after the war.",
+        "description": "Imperial advisers follow the loans. With each new project, Beccin gains a greater say in how the republic spends its money.",
+        "rumors": [],
+        "order_id": "5004"
+    },
+    {
         "id": 4,
-        "order_id": "05002",
+        "order_id": "5005",
         "theme": "scroll",
         "date": "71 BEC",
         "title": "The Endless Winter's End",
@@ -61,27 +103,26 @@
     },
     {
         "id": 3,
-        "order_id": "05003",
+        "order_id": "5006",
         "theme": "scroll",
         "date": "73 BEC",
-        "title": "Shadowfell Attack on Delphi",
-        "summary": "The Witches' Council of Delphi repels a major incursion from the Shadowfell.",
-        "short_description": "The Witches' Council of Delphi repels a major, coordinated incursion from the Shadowfell, though the city is damaged.",
-        "description": "A coordinated, large-scale attack on Delphi was launched by forces from the Shadowfell. The Witches' Council managed to repel the incursion, but the city was damaged and the veil between planes was weakened.",
+        "title": "The Fall of Delphi",
+        "summary": "A tear near Delphi lets forces from the Shadowfell through. The city loses 1.4 million people in a day.",
+        "short_description": "A tear near Delphi lets forces from the Shadowfell through. The city loses 1.4 million people in a day.",
+        "description": "Many High Proxies of the Athenaeum die in the disaster remembered as the Slip. In its aftermath the Athenaeum reaches out to Eschatia. The republic refuses reconciliation.",
         "tags": [
             "magic",
             "conflict",
             "planar"
         ],
-        "rumors": [
-            "The attack was a distraction. While the witches fought the shades, a single assassin stole something from the archives.",
-            "It wasn't the Shadowfell. It was a test by the *Atheneum* to see how strong the witches really are.",
-            "One of the witches *inside* Delphi opened the portal. They're hunting for a traitor now."
+        "rumors": [],
+        "aliases": [
+            "Shadowfell Attack on Delphi"
         ]
     },
     {
         "id": 1,
-        "order_id": "05004",
+        "order_id": "5007",
         "theme": "scroll",
         "date": "75 BEC",
         "title": "Pirates!",
@@ -113,7 +154,7 @@
     },
     {
         "id": 2,
-        "order_id": "05006",
+        "order_id": "5008",
         "theme": "scroll",
         "date": "75 BEC",
         "title": "Wyss Ascends",
@@ -129,5 +170,20 @@
             "The gods are silent because Wyss is doing their dirty work, cleaning up the Hells after Malchor vanished.",
             "I heard Wyss is just a puppet for a greater, unknown power from the Far Realm."
         ]
+    },
+    {
+        "id": "iron_act",
+        "theme": "scroll",
+        "date": "77 BEC",
+        "tags": [
+            "Beccin",
+            "Eschatia"
+        ],
+        "title": "The Iron Act",
+        "summary": "The Elven Senate grants Beccin a railway route through the Sacred Forests.",
+        "short_description": "The Elven Senate grants Beccin a railway route through the Sacred Forests.",
+        "description": "When the Empire demands collateral for further loans, the Senate yields the right to build the Trans-Continental Railroad through the forests.",
+        "rumors": [],
+        "order_id": "5009"
     }
 ]

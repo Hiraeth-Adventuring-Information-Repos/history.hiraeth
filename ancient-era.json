@@ -5,8 +5,8 @@
     "title": "The Dragon Civil War",
     "date": "Early Dragon's Age",
     "position": { "top": "95%", "left": "20%" },
-    "summary": "A divine civil war between dragons ends with a tragic pact to imprison a primordial god.",
-    "description": "The Dragon's Age began with a divine civil war. `Voidos` favored his \"daughter\" Tiamat, encouraging her cruel, chaotic nature. This horrified his \"son\" Bahamut, who saw this as a perversion of their father's \"orderly\" aspect. Bahamut and his Metallic dragons rebelled against Voidos and Tiamat's Chromatic horde. Desperate to defeat a primordial god, Bahamut made a tragic pact with the `Ancient Evil`. Together, they imprisoned Voidos in a black hole. The war was won, but Bahamut, shamed by his alliance and his patricide, retreated from the world in self-imposed exile.",
+    "summary": "Dragon songs tell of a war between the flights of Bahamut and Tiamat.",
+    "description": "In one telling, Bahamut leads the Metallic dragons against Tiamat and her Chromatic flight. The singers give Bahamut a terrible bargain with the Ancient Evil. Other accounts of the imprisonment of Voidos leave Bahamut out entirely. The order of these events remains uncertain.",
     "rumors": [
       "Bahamut did not \"ally\" with the Ancient Evil; he *released* it, and it turned on Voidos on its own, an act Bahamut now regrets.",
       "Tiamat and Bahamut were not the leaders; they were just figureheads for a war between the Gem dragons (for balance) and all the others.",
@@ -20,7 +20,7 @@
     "date": "Early Dragon's Age",
     "position": { "top": "90%", "left": "50%" },
     "summary": "A long-lived Elf traps an ancient evil in a labyrinthine ship at the gods' request.",
-    "description": "After the jailing of Voidos, the gods realized the `Ancient Evil`—unleashed by the Dragon Civil War—was too powerful to be left free. They turned to the one mortal who had survived their flood: the long-lived Elf, Utnopishtim. They tasked him with fighting and containing the entity. He converted his massive ship, \"The Maze,\" into a prison, successfully luring the Ancient Evil inside and trapping it within its labyrinthine halls.",
+    "description": "In the tale of the Maze, the gods realized the Ancient Evil was too powerful to be left free. They turned to the one mortal who had survived their flood: the long-lived Elf, Utnopishtim. They tasked him with fighting and containing the entity. He converted his massive ship, \"The Maze,\" into a prison, successfully luring the Ancient Evil inside and trapping it within its labyrinthine halls.",
     "rumors": [
       "Utnopishtim did not *trap* the Ancient Evil; he *merged* with it to contain it, and now sails the Astral Sea as a monstrous entity.",
       "\"The Maze\" is not a ship; it is a pocket dimension, and it is hidden somewhere on the material plane.",
@@ -47,7 +47,7 @@
     "date": "The Dragon's Age",
     "position": { "top": "80%", "left": "35%" },
     "summary": "The dragon Tiamat establishes a brutal, planet-spanning empire known as the Zarate.",
-    "description": "Bahamut won the war but lost the peace. With Voidos imprisoned and the Metallic flight shattered and in exile, Tiamat escaped destruction. She and her Chromatic horde filled the power vacuum, establishing a brutal, planet-spanning empire. This was the \"Zarate,\" a reign of terror under the Chromatic Zars, with Tiamat herself as the Dragon Queen. This is why the Dragon's Age is remembered as an era of supreme evil.",
+    "description": "Accounts of the Zarate tell of Tiamat and her Chromatic flight establishing a brutal, planet-spanning empire. This was the \"Zarate,\" a reign of terror under the Chromatic Zars, with Tiamat herself as the Dragon Queen. This is why the Dragon's Age is remembered as an era of supreme evil.",
     "rumors": [
       "The \"Zar\" title wasn't draconic; it was a Giant word for \"slave-master,\" which the dragons adopted as a mockery.",
       "Bahamut was not in \"exile\"; he was imprisoned *by Tiamat*, who then ruled unopposed.",
