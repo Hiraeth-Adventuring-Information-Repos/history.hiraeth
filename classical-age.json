@@ -3,7 +3,7 @@
         "id": 307,
         "order_id": "02051",
         "theme": "mosaic",
-        "date": "c. -3,020 BEC",
+        "date": "-3,020 BEC · traditional date",
         "title": "Astrousian Campaigns",
         "summary": "Expeditions to reclaim Astrousia from dragon overlords meet mixed success; dragons rebrand as 'God Kings'.",
         "short_description": "Expeditions to reclaim Astrousia from dragon overlords meet mixed success, leading the dragons to rebrand as 'God Kings'.",
@@ -17,33 +17,39 @@
             "The dragons *let* them win. It's easier to be a 'God King' than a 'dragon overlord.' Less paperwork.",
             "Astrousia isn't a continent. It's the back of a sleeping, world-sized turtle.",
             "The expeditions never came back. The 'mixed success' stories are just propaganda."
+        ],
+        "account": "Disputed account",
+        "sources": [
+            "Earlier timeline"
         ]
     },
     {
         "id": 306,
         "order_id": "02052",
         "theme": "mosaic",
-        "date": "c. -3,020 BEC",
+        "date": "-3,020 BEC · traditional date",
         "title": "Rise of the Athenaeum",
-        "summary": "The Athenaeum forms within the First Elven State to fend off the Becarras barbarians.",
-        "short_description": "The Athenaeum, a complex government, forms within the First Elven State to fend off barbarian hordes.",
-        "description": "The Athenaeum forms within the First Elven State, a complex government designed to fend off the 'Becarras barbarians' (early Beccin peoples).",
+        "summary": "Elven accounts trace the Athenaeum’s early influence to the defense of their lands.",
+        "short_description": "Elven accounts trace the Athenaeum’s early influence to the defense of their lands.",
+        "description": "Scholars and mages gain authority as elven rulers seek protection against the Becarras. The surviving accounts give no single year for the Athenaeum’s founding.",
         "tags": [
             "elven",
             "politics",
-            "conflict"
+            "conflict",
+            "Athenaeum"
         ],
-        "rumors": [
-            "The 'barbarians' were just humans who wanted their land back from the elves.",
-            "The 'Athenaeum' was just a library. The 'government' part came later, when the librarians got ambitious.",
-            "Beccarack himself was a half-elf, which is why the elves hated him so much."
+        "rumors": [],
+        "account": "Disputed account",
+        "sources": [
+            "Earlier timeline",
+            "Gazetteer of Hiraeth · Athenaeum"
         ]
     },
     {
         "id": 305,
         "order_id": "02053",
         "theme": "mosaic",
-        "date": "c. -3,020 BEC",
+        "date": "-3,020 BEC · traditional date",
         "title": "Arcane Renaissance",
         "summary": "A surge in arcane research leads to the creation of the first magical schools and academies.",
         "short_description": "A surge in arcane research leads to the creation of the first magical schools and academies, making magic a true field of study.",
@@ -57,13 +63,17 @@
             "This 'renaissance' is what woke up the Ancient Evil that tricked Minos.",
             "The 'first academy' was just a pyramid scheme. You paid a fortune, and they taught you 'Prestidigitation'.",
             "This is when mortals first started challenging the gods, and the gods did *not* like it."
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Earlier timeline"
         ]
     },
     {
         "id": 304,
         "order_id": "02049",
         "theme": "mosaic",
-        "date": "c. -4,020 BEC",
+        "date": "-4,020 BEC · traditional date",
         "title": "Founding of the First Kingdoms",
         "summary": "The first true human civilizations emerge from scattered tribes and establish stable governance.",
         "short_description": "The first true human civilizations emerge from scattered tribes, establishing stable governance and building the first walled cities.",
@@ -77,13 +87,17 @@
             "The 'First Kingdom' was ruled by a vampire. He's still ruling it, just under a different name.",
             "It was the elves who taught humans how to build cities, and they've regretted it ever view.",
             "The 'first king' was the first person to cast a 'Geas' spell, and he just *made* everyone obey him."
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Earlier timeline"
         ]
     },
     {
         "id": 303,
         "order_id": "02050",
         "theme": "mosaic",
-        "date": "c. -4,020 BEC",
+        "date": "-4,020 BEC · traditional date",
         "title": "Invention of Written Magic",
         "summary": "Wizards begin codifying spells, leading to the first spellbooks. Older rune magic fades.",
         "short_description": "Wizards begin codifying spells into written language, leading to the first spellbooks and the decline of older rune magic.",
@@ -97,13 +111,17 @@
             "Written magic is *weaker* than rune magic. It's just faster. It's quantity over quality.",
             "The first 'spellbook' was just a dragon's diary, which a human found and misunderstood.",
             "The Athenaeum hunts down and destroys rune-magic users. They see it as a threat."
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Earlier timeline"
         ]
     },
     {
         "id": 302,
         "order_id": "02001",
         "theme": "mosaic",
-        "date": "c. -5,020 BEC",
+        "date": "-5,020 BEC · traditional date",
         "title": "The Underlight War",
         "summary": "Dwarves descend into the Underdark to fight rising evil forces, securing their kingdom.",
         "short_description": "Dwarves descend into the Underdark to fight rising evil forces, securing their underground kingdoms.",
@@ -117,26 +135,66 @@
             "The dwarves didn't *win*. They just made a *deal* with the Mind Flayers. 'You stay on your side, we stay on ours.'",
             "The dwarves descended to chase a vein of mythical ore. The 'war' was just what they told the surface-dwellers.",
             "The drow were *fleeing* something worse. The dwarves just got in the way."
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Earlier timeline"
         ]
     },
     {
         "id": 301,
-        "order_id": "02000",
+        "order_id": "02003",
         "theme": "mosaic",
-        "date": "-5,500 BEC",
+        "date": "After the Dragon Purge · year unknown",
         "title": "End of the Dragon Bounty",
-        "summary": "The gods end their bounty, believing (incorrectly) that all vile dragons have been eradicated.",
-        "short_description": "The gods end their bounty on vile dragons, believing them all to be eradicated, forcing the remaining ones into hiding.",
-        "description": "The gods officially end their bounty on vile dragons, believing (incorrectly) that all of them have been eradicated. The remaining dragons go into hiding or flee to Astrousia.",
+        "summary": "The gods call off the hunt. Surviving dragons find refuge beyond the hunters’ reach.",
+        "short_description": "The gods call off the hunt. Surviving dragons find refuge beyond the hunters’ reach.",
+        "description": "Some chronicles declare the last dragon slain. Accounts from Astrousia tell of dragon rulers long after the bounty ended.",
         "tags": [
             "dragon",
             "divine",
             "politics"
         ],
-        "rumors": [
-            "The gods knew they weren't all dead. They just got *bored* and didn't want to pay the bounty anymore.",
-            "The bounty hunters became a problem themselves, so the gods just fired them all.",
-            "The dragons that fled to Astrousia are the 'God Kings' the Athenaeum is fighting. It's the same war, just with a new name."
+        "rumors": [],
+        "account": "Disputed account",
+        "sources": [
+            "Earlier timeline"
+        ]
+    },
+    {
+        "id": "white_silence",
+        "title": "The War of the White Silence",
+        "date": "Before Cormanthil’s decline · year disputed",
+        "order_id": "02048",
+        "theme": "mosaic",
+        "summary": "Cormanthil turns back the armies of the Lich-King Winrich at terrible cost.",
+        "description": "Fragments of the war survive in Casgate. In Eschatia, the story continues long after the armies withdraw. The south’s weather changes, the empire exhausts its reserves of high magic, and the elves retreat into their forests.",
+        "rumors": [],
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide",
+            "Gazetteer of Hiraeth · Cormanthil"
+        ],
+        "tags": [
+            "Eschatia",
+            "Cormanthil"
+        ]
+    },
+    {
+        "id": "arcane_schools",
+        "title": "The Inheritance of Arcana",
+        "date": "After Arcana’s death",
+        "order_id": "02002",
+        "theme": "mosaic",
+        "summary": "Arcana’s students turn remembered lessons into a craft they can teach.",
+        "description": "A spell that works for one student may fail for another. By comparing the words, signs and materials they use, practitioners learn which parts of a working can be passed on. Small circles of pupils and teachers preserve the results.",
+        "rumors": [],
+        "account": "Recorded history",
+        "sources": [
+            "The Ars of Arcana’s Blood · ch. 2"
+        ],
+        "tags": [
+            "Arcana"
         ]
     }
 ]

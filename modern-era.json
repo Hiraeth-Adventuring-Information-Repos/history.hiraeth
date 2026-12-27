@@ -11,11 +11,16 @@
         "tags": [
             "prophecy",
             "cataclysm",
-            "divine"
+            "divine",
+            "Eschatia"
         ],
         "rumors": [],
         "aliases": [
             "The Stars Fall"
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide"
         ]
     },
     {
@@ -30,7 +35,11 @@
         "short_description": "Beccin begins its count of years.",
         "description": "The founding gives the imperial calendar its starting point. The Night of Fallen Stars lies twenty-five years before it.",
         "rumors": [],
-        "order_id": "5001"
+        "order_id": "5001",
+        "account": "Recorded history",
+        "sources": [
+            "Gazetteer of Hiraeth · Beccin Empire"
+        ]
     },
     {
         "id": "armistice",
@@ -45,7 +54,12 @@
         "short_description": "The Gilded Nations and Beccin end the Great War without Eschatia at the table.",
         "description": "Eschatia fought alongside the Gilded Nations. To the allies who signed the treaty, it was an armistice. To the republic left exposed by its terms, it became the Great Betrayal.",
         "rumors": [],
-        "order_id": "5002"
+        "order_id": "5002",
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide",
+            "Gazetteer of Hiraeth · The Gilded Nations"
+        ]
     },
     {
         "id": 5,
@@ -58,12 +72,18 @@
         "description": "The Athenaeum had long governed its own affairs within Eschatia. When it withdrew, the republic lost scholars, engineers and the knowledge it needed to keep its defenses working.",
         "tags": [
             "Eschatia",
-            "magic"
+            "magic",
+            "Athenaeum"
         ],
         "rumors": [],
         "aliases": [
             "Atheneum",
             "Athenium"
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide",
+            "Gazetteer of Hiraeth · Athenaeum"
         ]
     },
     {
@@ -79,7 +99,11 @@
         "short_description": "Beccin offers Eschatia low-interest loans to rebuild after the war.",
         "description": "Imperial advisers follow the loans. With each new project, Beccin gains a greater say in how the republic spends its money.",
         "rumors": [],
-        "order_id": "5004"
+        "order_id": "5004",
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide"
+        ]
     },
     {
         "id": 4,
@@ -99,6 +123,11 @@
             "They didn't 'defeat' Morena. They just reminded her of a lost love, and she let the world go.",
             "The 'Frozen Rose' are frauds. The winter ended on its own schedule. They just took the credit.",
             "The goddess Morena isn't defeated, she's just *trapped* inside a glacier. The one Winrich was in. What if she breaks out... with him?"
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Earlier timeline",
+            "Guide to Deities · Morena"
         ]
     },
     {
@@ -109,15 +138,23 @@
         "title": "The Fall of Delphi",
         "summary": "A tear near Delphi lets forces from the Shadowfell through. The city loses 1.4 million people in a day.",
         "short_description": "A tear near Delphi lets forces from the Shadowfell through. The city loses 1.4 million people in a day.",
-        "description": "Many High Proxies of the Athenaeum die in the disaster remembered as the Slip. In its aftermath the Athenaeum reaches out to Eschatia. The republic refuses reconciliation.",
+        "description": "Many High Proxies of the Athenaeum die in the disaster remembered as the Slip. In its aftermath the Athenaeum reaches out to Eschatia. The republic refuses reconciliation. Survivors date their first encounters with the Static to the aftermath of the Slip.",
         "tags": [
             "magic",
             "conflict",
-            "planar"
+            "planar",
+            "Athenaeum",
+            "Shadowfell"
         ],
         "rumors": [],
         "aliases": [
             "Shadowfell Attack on Delphi"
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide",
+            "Realmwalker’s Guide · The Shadowfell – Narfars",
+            "Gazetteer of Hiraeth · Athenaeum"
         ]
     },
     {
@@ -150,6 +187,11 @@
                 "title": "The Blockade of Port Authority",
                 "description": "A pirate fleet blockades Port Authority, the busiest port in the Gilded Nations, causing economic chaos."
             }
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Earlier timeline",
+            "Gazetteer of Hiraeth · The Gilded Nations"
         ]
     },
     {
@@ -163,12 +205,21 @@
         "description": "The enigmatic figure known as Wyss successfully defeated the Cave Mother, a powerful chthonic entity. Wyss has now claimed leadership and control over the first layer of Hell.",
         "tags": [
             "supernatural",
-            "politics"
+            "politics",
+            "Hell"
         ],
         "rumors": [
             "Wyss didn't *kill* the Cave Mother. They *merged* with it. That's why they're so powerful now.",
-            "The gods are silent because Wyss is doing their dirty work, cleaning up the Hells after Malchor vanished.",
+            "The gods are silent because Wyss is doing their dirty work, cleaning up the Hells after Malcore vanished.",
             "I heard Wyss is just a puppet for a greater, unknown power from the Far Realm."
+        ],
+        "account": "Recorded history",
+        "sources": [
+            "Earlier timeline",
+            "Realmwalker’s Guide · Hell & Pandæmonium"
+        ],
+        "aliases": [
+            "First orbit of Hell"
         ]
     },
     {
@@ -184,6 +235,47 @@
         "short_description": "The Elven Senate grants Beccin a railway route through the Sacred Forests.",
         "description": "When the Empire demands collateral for further loans, the Senate yields the right to build the Trans-Continental Railroad through the forests.",
         "rumors": [],
-        "order_id": "5009"
+        "order_id": "5009",
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide",
+            "Gazetteer of Hiraeth · Beccin Empire"
+        ]
+    },
+    {
+        "id": "currency",
+        "title": "The Currency Ban",
+        "date": "65 BEC",
+        "order_id": "5004a",
+        "theme": "scroll",
+        "summary": "Eschatia bars Gilded currency from government business.",
+        "description": "The ban applies to government business. Some Eschatians date their country’s shift into Beccin’s sphere of influence to the day the offices stopped accepting Gilded coins.",
+        "rumors": [],
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide",
+            "Gazetteer of Hiraeth · The Gilded Nations"
+        ],
+        "tags": [
+            "Beccin",
+            "Eschatia"
+        ]
+    },
+    {
+        "id": "silence",
+        "title": "The Silence",
+        "date": "Late 79 BEC",
+        "order_id": "5010",
+        "theme": "scroll",
+        "summary": "The Static overwhelms long-distance magic in Eschatia.",
+        "description": "A sending goes unanswered. A scrying glass shows nothing. In the months before 80 BEC, the noise that once troubled diviners cuts whole communities off from one another.",
+        "rumors": [],
+        "account": "Recorded history",
+        "sources": [
+            "Rebels of Eschatia · Players’ Guide"
+        ],
+        "tags": [
+            "Eschatia"
+        ]
     }
 ]

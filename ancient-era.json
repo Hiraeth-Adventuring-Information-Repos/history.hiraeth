@@ -1,5 +1,41 @@
 [
   {
+    "id": "cormanthil",
+    "title": "Cormanthil Among the Dragons",
+    "date": "Early Dragon’s Age",
+    "theme": "tablet",
+    "position": { "top": "97%", "left": "48%" },
+    "summary": "The elven empire of Cormanthil holds lands in the south and west.",
+    "description": "The oldest surviving accounts place Cormanthil’s wars against dragons before its struggle with Winrich. No founding year survives in those accounts.",
+    "rumors": [],
+    "account": "Recorded history",
+    "sources": [
+      "Rebels of Eschatia · Players’ Guide",
+      "Gazetteer of Hiraeth · Cormanthil"
+    ],
+    "tags": [
+      "Cormanthil"
+    ]
+  },
+  {
+    "id": "voidos_bound",
+    "title": "The Imprisonment of Voidos",
+    "date": "Before humanity",
+    "theme": "tablet",
+    "position": { "top": "90%", "left": "48%" },
+    "summary": "The Ancient Evil imprisons Voidos, the primordial power of space.",
+    "description": "Voidos can neither speak to the other gods nor answer a prayer. To those left outside the prison, that silence is indistinguishable from death. Dragon songs disagree over who else took part.",
+    "rumors": [],
+    "account": "Religious tradition",
+    "sources": [
+      "Guide to Deities · Voidos",
+      "Guide to Deities · The Ancient Evil"
+    ],
+    "tags": [
+      "Voidos"
+    ]
+  },
+  {
     "id": "dragon_rebellion",
     "theme": "tablet",
     "title": "The Dragon Civil War",
@@ -11,6 +47,15 @@
       "Bahamut did not \"ally\" with the Ancient Evil; he *released* it, and it turned on Voidos on its own, an act Bahamut now regrets.",
       "Tiamat and Bahamut were not the leaders; they were just figureheads for a war between the Gem dragons (for balance) and all the others.",
       "The `Ancient Evil`'s price for its help was a \"foothold\" in the material plane, which Utnopishtim was then forced to contain."
+    ],
+    "account": "Disputed account",
+    "sources": [
+      "Guide to Deities · Voidos",
+      "Earlier timeline",
+      "Guide to Deities · The Ancient Evil"
+    ],
+    "tags": [
+      "Voidos"
     ]
   },
   {
@@ -25,6 +70,11 @@
       "Utnopishtim did not *trap* the Ancient Evil; he *merged* with it to contain it, and now sails the Astral Sea as a monstrous entity.",
       "\"The Maze\" is not a ship; it is a pocket dimension, and it is hidden somewhere on the material plane.",
       "The Ancient Evil *let* itself be captured, as it is now slowly corrupting Utnopishtim to be its vessel."
+    ],
+    "account": "Disputed account",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · The Ancient Evil"
     ]
   },
   {
@@ -38,6 +88,11 @@
     "rumors": [
       "Gnomes are not a new race, but Elves who were \"shrunk\" by the flood.",
       "Hesta created Gnomes to be the world's storytellers, to ensure the tragedies of the Creation Age were never forgotten."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Hesta"
     ]
   },
   {
@@ -52,6 +107,10 @@
       "The \"Zar\" title wasn't draconic; it was a Giant word for \"slave-master,\" which the dragons adopted as a mockery.",
       "Bahamut was not in \"exile\"; he was imprisoned *by Tiamat*, who then ruled unopposed.",
       "Not all Chromatics were evil, but Tiamat's magical and political power was so great that any who opposed her were executed."
+    ],
+    "account": "Disputed account",
+    "sources": [
+      "Earlier timeline"
     ]
   },
   {
@@ -66,6 +125,10 @@
       "Aspasia is not a \"new\" god, but an old, dark elemental spirit that was awakened and corrupted by the dragons' greed.",
       "She is the \"daughter\" of Tiamat and the land of Tewhal itself.",
       "The land of Tewhal was not just *any* land; it was a sacred grove of Pythia, and its desecration is the true source of Aspasia's power."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline"
     ]
   },
   {
@@ -75,11 +138,16 @@
     "date": "The Dragon's Age (during `dragon_ascendancy`)",
     "position": { "top": "70%", "left": "25%" },
     "summary": "Overcrowded slave pits give rise to a wasting pestilence and a new goddess of plague.",
-    "description": "In the magically-irradiated, overcrowded slave pits of Tewhal, a new sickness emerged. It was not a natural cycle of `Worg`. It was a wasting, lung-choking pestilence, known to the Elves by the ancient name *Morivindë* (the \"Dark Breath\" or \"Withering Cough\"). This concentrated wave of unnatural suffering and slow death gave rise to `Asthenia`, the Goddess of Pestilence.",
+    "description": "In the magically-irradiated, overcrowded slave pits of Tewhal, a new sickness emerged. It was not a natural cycle of `Wrog`. It was a wasting, lung-choking pestilence, known to the Elves by the ancient name *Morivindë* (the \"Dark Breath\" or \"Withering Cough\"). This concentrated wave of unnatural suffering and slow death gave rise to `Asthenia`, the Goddess of Pestilence.",
     "rumors": [
       "`Asthenia` is `Aspasia`'s \"sister,\" born of the same blight.",
       "A dragon-worshipper of `Evelesco` engineered the plague, but it escaped his control and `Asthenia` was born from it.",
-      "The *Morivindë* did not just kill; it *ate* the soul, which is why Asthenia is a Neutral Evil god and a rival of Worg."
+      "The *Morivindë* did not just kill; it *ate* the soul, which is why Asthenia is a Neutral Evil god and a rival of Wrog."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Asthenia"
     ]
   },
   {
@@ -93,6 +161,13 @@
     "rumors": [
       "Humans were Arcana's *second* creation; his first was a failure so complete he erased it from history.",
       "The other gods weren't mocking Humans; they were *afraid* of them, as their short lives and ambition made them dangerously unpredictable."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Guide to Deities · Arcana"
+    ],
+    "tags": [
+      "Arcana"
     ]
   },
   {
@@ -107,6 +182,14 @@
       "Arcana didn't descend out of depression; he was *exiled* by the other gods for creating Humans without permission.",
       "He had a mortal lover among the humans, and their child was the first sorcerer.",
       "The \"Arcana\" language is not new; it's the language of the \"previous world,\" and he taught it to humans in an attempt to restore what was lost."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Guide to Deities · Arcana",
+      "The Ars of Arcana’s Blood · ch. 2"
+    ],
+    "tags": [
+      "Arcana"
     ]
   },
   {
@@ -115,12 +198,17 @@
     "title": "The Birth of the Weave",
     "date": "The Dragon's Age",
     "position": { "top": "55%", "left": "15%" },
-    "summary": "The god Arcana is slain by a dragon, and his divine blood creates the magical Weave.",
-    "description": "One of Tiamat's high Zars, a powerful ancient dragon, saw `Arcana` as a font of knowledge and a potential threat. The dragon captured Arcana and brought him to an island in the lake atop Mount Primo, torturing him for his divine power. Arcana refused. His human followers from Delphi rose up to save him, but were too late. The dragon slew Arcana. The gods were shocked. As Arcana died, his divine blood soaked into the fabric of reality, creating the Weave. This new force was chaotic, but mortals found they could access it using the *language of Arcana* he had taught them.",
-    "rumors": [
-      "Arcana wasn't killed; he *chose* to die, sacrificing himself to give his \"children\" a gift the other gods denied them.",
-      "The dragon didn't want knowledge; Tiamat ordered Arcana's execution, seeing his \"empowerment\" of mortals as a direct threat to her Zarate.",
-      "The Weave is not a new force, but Arcana's shattered consciousness. Every spell cast is a moment of channeling his broken mind."
+    "summary": "A dragon kills Arcana at Mount Primo. The god’s Blood passes into the world.",
+    "description": "At Mount Primo the dragon Maekrix tries to wrest the secret of godhood from Arcana. Witch commentaries say Eve and Lilith hear Arcana’s last words. In the teaching that follows, the Blood is what Arcana leaves behind, the Weave is the pattern it follows, and the Ars is the craft of working with that pattern.",
+    "rumors": [],
+    "account": "Religious tradition",
+    "sources": [
+      "Guide to Deities · Arcana",
+      "The Ars of Arcana’s Blood · ch. 2"
+    ],
+    "tags": [
+      "Arcana",
+      "Lilith"
     ]
   },
   {
@@ -135,6 +223,14 @@
       "The opossum didn't steal fire from Hesta; it stole it from the hearth of the very dragon that killed Arcana, an act of pure revenge.",
       "It wasn't an opossum, but an early human shaman who shape-shifted into one.",
       "Hesta *let* the opossum steal the fire, as she, too, mourned Arcana and pitied the mortals."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Morena"
+    ],
+    "tags": [
+      "Arcana"
     ]
   },
   {
@@ -148,6 +244,14 @@
     "rumors": [
       "Dogs and cats are not *new* creatures, but spirits of loyalty and comfort given physical form by Hesta.",
       "They were created to be spies for Hesta, to watch over the mortals who now had the dangerous gift of arcane magic."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Hesta"
+    ],
+    "tags": [
+      "Arcana"
     ]
   },
   {
@@ -156,12 +260,15 @@
     "title": "The Dragon Purge",
     "date": "Late Dragon's Age",
     "position": { "top": "40%", "left": "20%" },
-    "summary": "The gods declare a holy war on the dragons in response to the murder of one of their own.",
-    "description": "The murder of `Arcana` by Tiamat's general was the last straw. The gods' grief and rage unified them. This was a direct assault on their family by Tiamat's empire. In a great act of vengeance, and to protect Arcana's legacy (his \"children\" and his \"blood,\" the Weave), the gods declared a holy war on the Zarate. They taught mortals divine magic, creating the first Clerics and Paladins to serve as their dragon-slaying armies.",
-    "rumors": [
-      "The gods didn't care about Arcana; they just used his death as an excuse to remove Tiamat, whose empire was becoming as powerful as their own.",
-      "Bahamut and his few remaining Metallics secretly returned, teaching the first Paladins how to fight their kin.",
-      "The \"divine magic\" was not a gift, but a leak from the Weave, just a different \"flavor\" of Arcana's blood."
+    "summary": "Divine proclamations set hunters on the trail of wyrms.",
+    "description": "Temple accounts cast the hunt as vengeance for Arcana. The surviving stories disagree about when it began and how it overlapped with the wars against the Zarate.",
+    "rumors": [],
+    "account": "Disputed account",
+    "sources": [
+      "Earlier timeline"
+    ],
+    "tags": [
+      "Arcana"
     ]
   },
   {
@@ -171,12 +278,20 @@
     "date": "Late Dragon's Age",
     "position": { "top": "35%", "left": "80%" },
     "summary": "The Dragon Queen Tiamat is defeated and imprisoned in the First Circle of Hell.",
-    "description": "The war against the Zarate reached its climax. Tiamat, the Dragon Queen, was finally cornered and defeated by the combined might of the gods' new mortal champions (the first Paladins and Clerics) and divine intervention. As punishment for her tyranny, her part in the Dragon Civil War, and her role in `Arcana`'s death, the gods `Worg`, `Minos`, and `Matrix` (the original forgers of Hell) bound her with divine chains. She was cast down and imprisoned in the First Circle of Hell, a prisoner later ruled by the upstart `Lilith`.",
+    "description": "The war against the Zarate reached its climax. Tiamat, the Dragon Queen, was finally cornered and defeated by the combined might of the gods' new mortal champions (the first Paladins and Clerics) and divine intervention. As punishment for her tyranny, her part in the Dragon Civil War, and her role in `Arcana`'s death, the gods `Wrog`, `Minos`, and `Matrix` (the original forgers of Hell) bound her with divine chains. She was cast down and imprisoned in the First Circle of Hell, a prisoner later ruled by the upstart `Lilith`.",
     "rumors": [
       "Tiamat was not *defeated* by mortals; she was betrayed from within by a Chromatic dragon who wanted her throne.",
       "Bahamut himself delivered the final blow, but could not bring himself to kill his \"sister,\" and so begged the gods to imprison her instead.",
       "Tiamat's imprisonment in Hell is a *deal* she made, not a punishment. She is now `Lilith`'s \"guardian,\" and her price is an army of devils.",
       "She is not just *in* the First Circle; she *is* the First Circle. Her body *is* the landscape."
+    ],
+    "account": "Disputed account",
+    "sources": [
+      "Earlier timeline",
+      "Realmwalker’s Guide · Hell & Pandæmonium"
+    ],
+    "tags": [
+      "Hell"
     ]
   },
   {
@@ -191,6 +306,16 @@
       "`Eve` and `Lilith` were the same person, split in two by a powerful spell.",
       "The \"council\" was a coven that made a pact with a fiend to unlock the Weave's full power.",
       "The magic-users were not \"new\" gods, but old gods who were posing as mortals to steal Arcana's power for themselves."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Eve, Circe, Guin, Hecate and Isis",
+      "The Ars of Arcana’s Blood · ch. 2"
+    ],
+    "tags": [
+      "Arcana",
+      "Lilith"
     ]
   },
   {
@@ -200,11 +325,16 @@
     "date": "Late Dragon's Age (during the `first_witches_council`)",
     "position": { "top": "25%", "left": "70%" },
     "summary": "Philosophical differences split the First Witches' Council into rival factions.",
-    "description": "The First Witches' Council was not unified. All the \"Founders\" (Eve, Isis, Hecate, Circe, Guin) fractured into rival camps. The \"Founders\" (Eve, Isis, Hecate) saw magic as a *science* of power, knowledge, and control over life/death. This led to heresies:\n\n* `Circe`'s \"Heresy of the Veils\": She declared magic was *art* and *perception*, not science.\n\n* `Guin`'s \"Heresy of the Aegis\": She declared the Weave was a *wound* to be *contained* and *bound*, not recklessly used.\n\n* The schism was bitter, splitting the council. The true origin of their godhood is a mystery. Were they mortals who \"ascended\" through their powerful philosophies? Or were they always divine beings, whose arguments were simply the first mortal record of their divine natures?",
+    "description": "The witches of Delphi disagree about what a spell is. Eve, Isis and Hecate pursue knowledge and control over life and death. Circe asks how perception shapes the spell. Guin studies its structure. Their followers will remember these disagreements as heresies.",
     "rumors": [
       "The \"schism\" was a lie. They all worked together to achieve godhood, and their \"rivalry\" is a front to ensure they control all aspects of magic.",
       "`Circe` did not \"ascend\"; she *became* her own perfect illusion and is now a being of pure thought.",
       "`Guin` did not \"ascend\"; she *became* her own perfect ward, and her \"realm\" is the very protective magic that binds the planes."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Eve, Circe, Guin, Hecate and Isis"
     ]
   },
   {
@@ -214,11 +344,24 @@
     "date": "Late Dragon's Age",
     "position": { "top": "20%", "left": "25%" },
     "summary": "Banished from the Witches' Council, Lilith rises to become the Queen of Hell.",
-    "description": "`Lilith` was banished from the First Witches' Council for her dark practices and ambition, which even the other \"Founders\" feared. Cast out, she met a devil named Malkor. They fell in love, and Lilith's ambition and power fueled Malkor's own. Together, they rose through the ranks of Hell—the realm forged by the lawful gods—and became its King and Queen, twisting its purpose of \"orderly punishment\" into one of \"ambitious corruption.\" She now rules a realm that contains the former Dragon Queen, Tiamat, as its most powerful prisoner.",
+    "description": "The witches tell of Lilith’s exile from their council. In the infernal tradition, Lilith and Malcore rise together to the throne. In Malcore’s absence, she rules the orbits of Hell from Pandæmonium.",
     "rumors": [
       "Lilith was not *banished*; she *left*, seeing the Council as weak and limiting.",
-      "Malkor was not a devil; he was a god (perhaps `Evelesco` in disguise) who seduced Lilith to his cause.",
+      "Malcore was not a devil; he was a god (perhaps `Evelesco` in disguise) who seduced Lilith to his cause.",
       "Lilith and Tiamat have a secret alliance, and Lilith is planning to unleash her as a weapon against the gods."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Lilith",
+      "Realmwalker’s Guide · Hell & Pandæmonium"
+    ],
+    "aliases": [
+      "Malkor"
+    ],
+    "tags": [
+      "Lilith",
+      "Hell"
     ]
   },
   {
@@ -233,6 +376,10 @@
       "The Drow (followers of `Skryxerthrykcis`) were created around this time, sent into the Underdark to combat the evil Dwarves of `Evelesco`.",
       "The \"fleeing\" dragons were just the weak ones. The most powerful ones are still on Fair, disguised as mortals.",
       "Bahamut, in disguise, personally led many of the Dragonborn to their mountain refuges to protect them."
+    ],
+    "account": "Disputed account",
+    "sources": [
+      "Earlier timeline"
     ]
   },
   {
@@ -241,12 +388,17 @@
     "title": "The Starry Child",
     "date": "End of the Dragon's Age",
     "position": { "top": "10%", "left": "85%" },
-    "summary": "The child of Hell's rulers dies and becomes a new constellation and a god of mystery.",
-    "description": "Lilith and Malkor, King and Queen of Hell, had a child named `Pyxis`. The child was born and swiftly died—some say murdered by a rival, others say he was too pure for Hell. His soul did not remain in Hell but was sent up into the heavens, where it joined `Etherea`'s realm. Pyxis's soul became a new constellation, a small point of light from a dark place, and in time, a god of Time and Mystery.",
-    "rumors": [
-      "Pixis did not *die*; he was *stolen* by the gods of light, who are raising him as their own weapon against Hell.",
-      "Lilith herself killed Pixis, as she saw his \"purity\" as a weakness.",
-      "Pixis is not a constellation; he is a wandering star, and those born under it are fated for tragedy."
+    "summary": "A constellation commemorates a child of Lilith. Worshippers call Pyxis the Enigma of Time.",
+    "description": "One story ends with the child’s death and a new light in the sky. Devotees of Pyxis tell of a power who lives across many timelines at once. To them the constellation marks just one of those lives.",
+    "rumors": [],
+    "account": "Disputed account",
+    "sources": [
+      "Guide to Deities · Pyxis",
+      "Earlier timeline",
+      "Guide to Deities · Lilith"
+    ],
+    "tags": [
+      "Lilith"
     ]
   }
 ]

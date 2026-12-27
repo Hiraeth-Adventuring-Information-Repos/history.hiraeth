@@ -11,6 +11,11 @@
       "The Ancient Evil isn't an echo; it's the *reason* the previous world was destroyed.",
       "Voidos, Pythia, and Minos did not *create* a new world; they *fled* to it, and the Ancient Evil followed them.",
       "This entity is not truly \"evil,\" but a natural force of unmaking, just as Pythia is a force of making."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · The Ancient Evil"
     ]
   },
   {
@@ -25,6 +30,18 @@
       "The 'previous world' was the realm of the primordials' parents, and Hiraeth was forged from their 'father's' corpse after they defeated him. That 'corpse' is the `Ancient Evil`, and it's not dead... just imprisoned.",
       "Hiraeth is not a new creation at all, but merely a forgotten, broken piece of the \"previous world\" that the gods are trying to repair.",
       "Voidos, Pythia, and Minos are not gods, but survivors."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Guide to Deities · Voidos",
+      "Realmwalker’s Guide · Intro to Cosmology",
+      "Earlier timeline",
+      "Guide to Deities · Pythia",
+      "Guide to Deities · Minos"
+    ],
+    "tags": [
+      "Voidos",
+      "Pythia"
     ]
   },
   {
@@ -39,6 +56,11 @@
       "Logos is not a separate god, but the collective consciousness of Voidos, Pythia, and Minos given form.",
       "Logos spoke a \"final name\" that, if ever discovered, could unravel all of creation.",
       "The other gods resent Logos, as his \"Naming\" put a leash on their infinite power."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Logos"
     ]
   },
   {
@@ -53,6 +75,12 @@
       "Bethtox and Simetra were not always enemies. In the beginning, they were lovers, and the twilight was the only time they could meet.",
       "Bethtox did not *create* light; he merely gathered all the light that Simetra had been hiding.",
       "The sun is not a god, but a gateway to a plane of pure fire, and Bethtox is the entity that guards it."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Bethtox",
+      "Guide to Deities · Simetra"
     ]
   },
   {
@@ -66,6 +94,15 @@
     "rumors": [
       "Tanzo and Ludis are not two gods, but two halves of a single being that was split apart.",
       "The first plants were actually sentient, and Ludis was their collective will given a divine spark."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Realmwalker’s Guide · Intro to Cosmology",
+      "Guide to Deities · Pythia"
+    ],
+    "tags": [
+      "Voidos",
+      "Pythia"
     ]
   },
   {
@@ -75,11 +112,19 @@
     "date": "Proto-History (simultaneous with `forging_of_the_world`)",
     "position": { "top": "80%", "left": "25%" },
     "summary": "The creation of the material world creates a vibrant, emotional echo that becomes the Feywild.",
-    "description": "The creation of the material world by Pythia was so overflowing with primal life and raw, untamed emotion that it \"bled\" a reflection of itself. The Prime Material became the world of matter, while this vibrant echo became a world of pure emotion and nature: the Feywild. This plane is the true home of Tanzo and Ludis, a place where their power as guardians of flora and fauna is absolute and undiluted.",
+    "description": "As life takes root on Pythia, another landscape flowers alongside it. In Marfar, the Feywild, feeling shapes the land. Travellers can sometimes cross between the two worlds through a portal.",
     "rumors": [
       "The Feywild is not a reflection; it is the \"first draft\" of the world, and the material plane is the less-magical copy.",
       "The Feywild is a sentient plane that *gave birth* to Tanzo and Ludis.",
       "There are fey \"gods\" in the Feywild that are just as powerful as the main pantheon, but they simply do not care about the material plane."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Realmwalker’s Guide · Intro to Cosmology",
+      "Realmwalker’s Guide · The Feywild – Marfar"
+    ],
+    "tags": [
+      "Feywild"
     ]
   },
   {
@@ -94,6 +139,14 @@
       "Nyx and Simetra are secretly the same goddess, playing a long game against Bethtox.",
       "The stars are not lights, but tiny holes in the veil of night, showing the true, blinding light of creation beyond.",
       "`Etherea` is not a separate being but is the \"true name\" of Nyx's own realm."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Nyx and Etherea"
+    ],
+    "tags": [
+      "Pythia"
     ]
   },
   {
@@ -107,6 +160,11 @@
     "rumors": [
       "Thala and Nostrum were once a single goddess who was driven mad and split in two by a horrifying creature from the deep.",
       "Nostrum is worshipped in reverence, but she is the more dangerous of the two, luring sailors to their doom with promises of discovery. Thala's storms are just warnings."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Thala"
     ]
   },
   {
@@ -116,11 +174,20 @@
     "date": "Proto-History",
     "position": { "top": "71%", "left": "15%" },
     "summary": "The first natural death of a living creature gives rise to the god of the life and death cycle.",
-    "description": "For ages, life existed without end. But time and existence take their toll, and the first living creature—a plant or perhaps an animal—finally died of natural causes. This event established the concept of decay and the natural cycle of life. From this first death, the god `Worg` was born. As the god of death and decay, Worg is neither evil nor good; he is the neutral, inevitable force that keeps the cycle of life and death turning.",
+    "description": "For ages, life existed without end. But time and existence take their toll, and the first living creature—a plant or perhaps an animal—finally died of natural causes. This event established the concept of decay and the natural cycle of life. From this first death, the god `Wrog` was born. As the god of death and decay, Wrog is neither evil nor good; he is the neutral, inevitable force that keeps the cycle of life and death turning.",
     "rumors": [
-      "Worg did not *come* from the first death; he *caused* it, introducing mortality to the world against Pythia's will.",
-      "Some believe Worg is an evil god, but that he is lawfully bound by Minos (Time) to only act when a creature's time is due.",
-      "Worg is the secret child of Pythia (Life) and Simetra (Darkness)."
+      "Wrog did not *come* from the first death; he *caused* it, introducing mortality to the world against Pythia's will.",
+      "Some believe Wrog is an evil god, but that he is lawfully bound by Minos (Time) to only act when a creature's time is due.",
+      "Wrog is the secret child of Pythia (Life) and Simetra (Darkness)."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Minos",
+      "Guide to Deities · Wrog"
+    ],
+    "aliases": [
+      "Worg"
     ]
   },
   {
@@ -130,11 +197,21 @@
     "date": "Proto-History (simultaneous with `first_death`)",
     "position": { "top": "68%", "left": "85%" },
     "summary": "The first death creates a somber, muted reflection of the material plane, the Shadowfell.",
-    "description": "Just as vibrant life created the Feywild, the first death created its own echo. This first act of natural decay and the emergence of `Worg` cast a \"negative\" reflection of the material plane. This new plane was a somber, muted world of shadows and introspection, which `Simetra`, Goddess of Darkness and Secrets, quickly claimed as her domain. It is a place of quiet, hidden truths and the neutral finality of death, a planar counterpoint to the Feywild's vibrancy.",
+    "description": "One tradition traces Narfars, the Shadowfell, to the first death and the emergence of Wrog. Travellers recognize the roads and buildings of the Material Plane there, twisted by shadow. Other accounts say the plane echoes Marfar itself.",
     "rumors": [
       "The Shadowfell is not an echo; it is the \"afterimage\" of the previous, dead world, clinging to Hiraeth.",
-      "Worg does not *rule* the Shadowfell; he merely *is* the Shadowfell.",
+      "Wrog does not *rule* the Shadowfell; he merely *is* the Shadowfell.",
       "Simetra *created* the plane as a perfect place to hide her secrets from Logos and Bethtox."
+    ],
+    "account": "Disputed account",
+    "sources": [
+      "Realmwalker’s Guide · Intro to Cosmology",
+      "Guide to Deities · Simetra",
+      "Realmwalker’s Guide · The Shadowfell – Narfars"
+    ],
+    "tags": [
+      "Shadowfell",
+      "Feywild"
     ]
   },
   {
@@ -149,6 +226,10 @@
       "Free Will was not a \"gift,\" but a \"curse\" invented by Logos to see what would happen.",
       "One god voted against Free Will, and now works to undermine it at every turn.",
       "\"Free Will\" is an illusion. `Matrix`, the god of destiny, already forged the fate of all things; the gods just gave mortals the *feeling* of choice."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline"
     ]
   },
   {
@@ -163,6 +244,11 @@
       "Eris existed all along, and she was the one who *whispered* the idea of the first lie to a mortal.",
       "The first lie was not spoken by a mortal, but by a god to another god.",
       "Logos was so disgusted by this perversion of his \"truth\" that he refuses to even acknowledge Eris's existence."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Eris"
     ]
   },
   {
@@ -177,6 +263,12 @@
       "The \"contest\" is not a battle, but a tragic love story; the seasons are Morena and Bethtox chasing each other across the sky, never able to be together.",
       "Morena didn't just *bring* winter; she was grieving a loss, and her sorrow froze the world. Bethtox's arrival was an attempt to console her.",
       "The seasons are unstable because the truce was brokered by a god who has since died, and it's slowly falling apart."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Bethtox",
+      "Guide to Deities · Morena"
     ]
   },
   {
@@ -191,6 +283,13 @@
       "Tiamat and Bahamut are not \"children\" of Voidos, but two lesser gods he captured and bound to his will.",
       "The Gem dragons are the *true* firstborn, and they serve as neutral observers in the coming war.",
       "Bahamut and Tiamat were once one being, the \"Dragon God,\" which Voidos split in two for his own amusement."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Guide to Deities · Voidos"
+    ],
+    "tags": [
+      "Voidos"
     ]
   },
   {
@@ -204,6 +303,11 @@
     "rumors": [
       "Dragons were not *given* language; they *stole* it from Logos, tearing the true names from his throat.",
       "The Dragons' ability to speak is why they are so arrogant, as they believe they are the true children of the God of Knowledge."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Logos"
     ]
   },
   {
@@ -217,6 +321,14 @@
     "rumors": [
       "The Elves are not \"new,\" but the actual souls of the lost race, reincarnated into new bodies.",
       "Pythia's \"lost race\" was not destroyed; she stole them from her old world and brought them here, an act that is the true cause of the gods' exile."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Pythia"
+    ],
+    "tags": [
+      "Pythia"
     ]
   },
   {
@@ -231,6 +343,12 @@
       "Loron was not their child, but a \"peace treaty\" they created together, a being of both light and shadow, who they then fought over until she fled to the moon.",
       "The Moon was not a *gift*; it was a *prison* created by Bethtox to keep Loron \"pure\" from her mother's influence.",
       "Loron and Simetra are not mother-daughter, but sisters. The \"dark side\" is Simetra's, and the \"light side\" is Loron's, a realm given to her by her lover, Bethtox."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Simetra",
+      "Guide to Deities · Loron"
     ]
   },
   {
@@ -245,6 +363,11 @@
       "There is a \"God of Dreams\" who is not Loron or Simetra, but a hidden entity that all gods must bargain with to access the dreamscape.",
       "Dreams are not \"influenced\" by gods; they are memories of the \"previous world\" bubbling up.",
       "The `Ancient Evil`'s true prison is the collective mortal subconscious, and nightmares are its attempts to escape."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Loron"
     ]
   },
   {
@@ -258,6 +381,11 @@
     "rumors": [
       "The Giants are the \"failed\" first draft of the Elves, discarded by Pythia and given life by Matrix.",
       "The Giants were not created by any god; they were born when the mountains themselves woke up."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Matrix"
     ]
   },
   {
@@ -272,6 +400,11 @@
       "`Eki` and `Zabyl` are not \"gods,\" but divine concepts the Giants discovered and named, giving them power.",
       "They are not new gods at all, but two of `Etherea`'s first angelic servants, who the Giants mistook for gods.",
       "`Zabyl` (Memory) is the child of `Eki` (Inspiration) and `Minos` (Time)."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Eki and Zabyl"
     ]
   },
   {
@@ -281,12 +414,17 @@
     "date": "Creation Age",
     "position": { "top": "35%", "left": "20%" },
     "summary": "The world's first murder leads to the creation of the Dwarves, a new race bound to the god of murder.",
-    "description": "Peace among the Elves and Giants was shattered when `Evelesco`, the God of Murder, whispered dissent. An Elf and a Giant (or perhaps two Elves) met in violence, committing the world's first murder. As the blood soaked into the earth, Evalesco gathered it. He took the rage, the betrayal, and the stone and forged a new race: the Dwarves. He bound them to his\n  will, forcing them into the darkness of the Underdark as his personal servants, forever tied to the world's first sin.",
+    "description": "Peace among the Elves and Giants was shattered when `Evelesco`, the God of Murder, whispered dissent. An Elf and a Giant (or perhaps two Elves) met in violence, committing the world's first murder. As the blood soaked into the earth, Evelesco gathered it. He took the rage, the betrayal, and the stone and forged a new race: the Dwarves. He bound them to his\n  will, forcing them into the darkness of the Underdark as his personal servants, forever tied to the world's first sin.",
     "rumors": [
       "It wasn't an Elf or Giant; the first murder was a god killing another god, and the \"mortal\" story is a cover-up.",
       "The Dwarves were not *created* by Evelesco, but were an existing race he captured and enslaved.",
       "The victim's blood \"cried out from the ground,\" staining the very soul of the world. The Dwarves' creation was a *sickness* in the earth, a curse given form.",
       "The victim of the first murder was not truly dead and walks the world as a nameless, vengeful spirit."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Matrix"
     ]
   },
   {
@@ -296,11 +434,22 @@
     "date": "Creation Age (shortly after `first_murder`)",
     "position": { "top": "32%", "left": "80%" },
     "summary": "A cabal of lawful gods forges the Hells as a plane of ordered punishment for evil souls.",
-    "description": "The gods were horrified by the first murder, not just by the act, but by `Evelesco`'s chaotic claim over the soul. To prevent all evil from feeding chaos, a cabal of \"lawful\" gods—`Worg` (Death), `Minos` (Time), and `Matrix` (Destiny)—collaborated. They forged a new plane, the Hells, as a place of *ordered* punishment. It was a realm designed to process and contain souls defined by evil choices, creating a lawful counterpart to Evalesco's chaotic hunger.",
+    "description": "After the first murder, Wrog, Minos and Matrix forge a realm for the judgment of souls. The orbits of Hell circle a sun called Judgement. From the castle of Pandæmonium, Lilith will one day rule them.",
     "rumors": [
       "The Hells were not \"new\"; they were a piece of the \"previous world\" that the gods salvaged as a prison.",
       "`Lilith` (not yet a goddess) was the first mortal soul to enter the Hells, and she began her conquest immediately.",
-      "This act deeply angered Evalesco, who now sees Worg and Matrix as his true enemies."
+      "This act deeply angered Evelesco, who now sees Wrog and Matrix as his true enemies."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Minos",
+      "Guide to Deities · Wrog",
+      "Guide to Deities · Matrix",
+      "Realmwalker’s Guide · Hell & Pandæmonium"
+    ],
+    "tags": [
+      "Hell"
     ]
   },
   {
@@ -314,7 +463,11 @@
     "rumors": [
       "The Dragons learned magic first and taught the Giants, a fact the Giants vehemently deny.",
       "Runic magic is so powerful because it's the *actual* language of the Giants, not just symbols.",
-      "The Dwarves' magic is more powerful than anyone knows, but they keep it hidden, waiting for the day to strike at Evalesco."
+      "The Dwarves' magic is more powerful than anyone knows, but they keep it hidden, waiting for the day to strike at Evelesco."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline"
     ]
   },
   {
@@ -328,6 +481,10 @@
     "rumors": [
       "The Giants *did* discover the secret to creating souls, and the \"Golems\" were the first Goblins, who later rebelled and fled.",
       "The magic to create Golems was a dark pact, and it is what drew the attention of the gods and led to the Giants' eventual departure."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline"
     ]
   },
   {
@@ -339,8 +496,13 @@
     "summary": "The gods of murder and strife conspire to ignite the world's first war, feeding on the conflict.",
     "description": "Seeking to increase their own power by feeding on mortal conflict, the God of Murder, `Evelesco`, and the Goddess of Strife, `Eris`, conspired. They sowed discord among the Giants, Dwarves, and Elves, turning minor disputes into bitter hatred. This ignited the First War, a brutal conflict that engulfed the world and fed the dark gods with every drop of blood and betrayal.",
     "rumors": [
-      "Eris and Evalesco did not start the war; they are simply the scapegoats for a war started by the \"good\" gods to cull the mortals' power.",
+      "Eris and Evelesco did not start the war; they are simply the scapegoats for a war started by the \"good\" gods to cull the mortals' power.",
       "The war was not between all three races, but was a secret war between the Elves and Dwarves, with the Giants acting as peacekeepers."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Eris"
     ]
   },
   {
@@ -355,6 +517,11 @@
       "Ianna was not a *new* god, but a minor spirit of courage that was elevated to godhood by this first act of true valor.",
       "The first \"hero\" was a Giant who died protecting an Elven village, an act that shamed both sides.",
       "Evelesco and Eris despise Ianna, as her very existence is an antidote to their power."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Ianna"
     ]
   },
   {
@@ -369,6 +536,11 @@
       "Matrix did not free all the Dwarves; many \"Duergar\" or \"dark dwarves\" chose to remain loyal to Evelesco, and a bitter civil war still rages in the deep.",
       "The \"reforging\" was a literal act: Matrix built a great \"Soul Forge\" that burned away their corruption, but also their memories of the time before.",
       "Matrix did not act alone, but was aided by a mortal hero whose name has been lost to history."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Matrix"
     ]
   },
   {
@@ -383,6 +555,10 @@
       "The Giants didn't *leave*; they were *banished* by the gods for refusing to stop the war.",
       "The Giants are still here, sleeping deep within the mountains, and will one day awaken.",
       "Their \"ships\" were not physical, but a powerful spell that transported their entire race to another dimension."
+    ],
+    "account": "Folklore",
+    "sources": [
+      "Earlier timeline"
     ]
   },
   {
@@ -398,6 +574,11 @@
       "One Elf, Utnopishtim, built a great ship and saved many, earning him a blessing of unnaturally long life from the gods.",
       "The Covenant has a secret addendum: \"Never again by water... but by fire, next time.\" This is the \"End of Days\" contingency.",
       "The Covenant is the only thing protecting the mortal races, and some gods (like Eris and Evelesco) are actively trying to find a loophole."
+    ],
+    "account": "Religious tradition",
+    "sources": [
+      "Earlier timeline",
+      "Guide to Deities · Thala"
     ]
   }
 ]
